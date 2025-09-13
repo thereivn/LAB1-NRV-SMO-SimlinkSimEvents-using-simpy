@@ -4,7 +4,7 @@ import csv
 import matplotlib.pyplot as plt
 
 # Параметры модели
-SIMULATION_TIME = 1000  # Общее время симуляции в минутах
+SIMULATION_TIME = 2000  # Общее время симуляции в минутах
 ARRIVAL_INTERVAL = (8.7, 10.3)  # Интервал прибытия (Uniform)
 CASHIER_SERVICE_TIME = (2.3, 0.7)  # Среднее и отклонение для кассира (Normal)
 SELLER_SERVICE_TIME = (10, 1.4)  # Среднее и отклонение для продавца (Normal)
